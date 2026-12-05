@@ -1,0 +1,7 @@
+{
+  "name": "patitas-motor",
+  "version": "1.0.0",
+  "description": "Motor clínico veterinario Patitas de Amor",
+  "main": "demo.js",
+  "scripts": {"demo": "node demo.js", "test": "node pruebas/todo.js"}
+}
